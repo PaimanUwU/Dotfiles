@@ -1,0 +1,26 @@
+# MacOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Database and Editor locks (Zed, etc.)
+*.mdb
+*.lock
+*.tmp
+
+# App-specific state
+.seiri/
+.trash/
+tmux/.config/tmux/plugins/
+ssh/.ssh
+zed/.config/zed/prompts/prompts-library-db.0.mdb
+herdr/.config/herdr/*.log
+herdr/.config/herdr/release-notes.json
+herdr/.config/herdr/session.json
+herdr/.config/herdr/sessions/
+herdr/.config/herdr/herdr.sock.*
+herdr/.config/herdr/plugins/
+herdr/.config/herdr/session-snapshots/
+
+# Git-specific (if you have nested repos, though rare)
+.git/

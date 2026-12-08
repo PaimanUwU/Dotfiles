@@ -1,0 +1,88 @@
+// This configuration is merged with the default vicinae configuration file, which you can obtain by running the `vicinae config default` command.
+// Every item defined in this file takes precedence over the values defined in the default config or any other imported file.
+//
+// You can make manual edits to this file, however you should keep in mind that this file may be written to by vicinae when a configuration change is made through the GUI.
+// When that happens, any custom comments or formatting will be lost.
+//
+// If you want to maintain a configuration file with your own comments and formatting, you should create a separate file and add it to the 'imports' array.
+//
+// Learn more about configuration at https://docs.vicinae.com/config
+
+{
+   "$schema": "https://vicinae.com/schemas/config.json",
+   "keybinding": "vim",
+   "global_shortcuts": {
+      "toggle": "control+SPACE"
+   },
+   "font": {
+      "normal": {
+         "family": "JetBrainsMono Nerd Font Mono"
+      }
+   },
+   "theme": {
+      "dark": {
+         "name": "catppuccin-mocha"
+      }
+   },
+   "telemetry": {
+      "system_info": false
+   },
+   "launcher_window": {
+      "compact_mode": {
+         "enabled": true
+      },
+      "material": "liquid_glass"
+   },
+   "providers": {
+      "@Keyruu/store.raycast.zen-browser": {
+         "preferences": {
+            "aiSearchHistoryLimitResults": "50",
+            "limitResults": "50",
+            "newTabShortcut": "command t",
+            "profileDirectorySuffix": "Default (alpha)",
+            "searchEngine": "DuckDuckGo"
+         },
+         "entrypoints": {
+            "new-window": {
+               "enabled": false
+            },
+            "search-bookmarks": {
+               "enabled": false
+            }
+         }
+      },
+      "applications": {
+         "entrypoints": {
+            "com.apple.AboutThisMacLauncher": {
+               "alias": "about"
+            },
+            "com.raycast.macos": {
+               "enabled": false
+            }
+         }
+      },
+      "core": {
+         "entrypoints": {
+            "list-extensions": {
+               "alias": "extension"
+            },
+            "refresh-apps": {
+               "alias": "refresh"
+            },
+            "search-emojis": {
+               "shortcut": "super+control+SPACE"
+            },
+            "sponsor": {
+               "enabled": false
+            }
+         }
+      },
+      "power": {
+         "entrypoints": {
+            "lock": {
+               "alias": "lock"
+            }
+         }
+      }
+   }
+}

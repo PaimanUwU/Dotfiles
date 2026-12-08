@@ -1,0 +1,27 @@
+(
+    move_left: Some(( code: Char('h'), modifiers: "")),
+    move_right: Some(( code: Char('l'), modifiers: "")),
+    move_up: Some(( code: Char('k'), modifiers: "")),
+    move_down: Some(( code: Char('j'), modifiers: "")),
+
+    // Shift+H and Shift+L to navigate tabs/panels fluidly
+    tab_toggle: Some(( code: Char('L'), modifiers: "SHIFT")),
+    tab_toggle_clw: Some(( code: Char('H'), modifiers: "SHIFT")),
+
+    // Page scrolling up and down using Ctrl+d / Ctrl+u
+    page_up: Some(( code: Char('u'), modifiers: "CONTROL")),
+    page_down: Some(( code: Char('d'), modifiers: "CONTROL")),
+
+    // Vim-like top/bottom of lists
+    home: Some(( code: Char('g'), modifiers: "")),
+    end: Some(( code: Char('G'), modifiers: "SHIFT")),
+
+    // Standard panel entry and exit
+    enter: Some(( code: Enter, modifiers: "")),
+    exit: Some(( code: Esc, modifiers: "")),
+    exit_popup: Some(( code: Esc, modifiers: "")),
+
+    // Staging and Unstaging actions
+    stage: Some(( code: Char('s'), modifiers: "")),
+    unstage: Some(( code: Char('u'), modifiers: "")),
+)

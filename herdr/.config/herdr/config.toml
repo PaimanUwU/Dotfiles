@@ -1,0 +1,136 @@
+onboarding = false
+[keys]
+prefix = "ctrl+space"
+
+# Prefix-mode actions
+detach = "prefix+q"
+reload_config = "prefix+r"
+settings = "prefix+comma"
+workspace_picker = "prefix+s"
+toggle_sidebar = "prefix+b"
+
+# Pane navigation (vim keys)
+# focus_pane_left = "ctrl+h"
+# focus_pane_down = "ctrl+j"
+# focus_pane_up = "ctrl+k"
+# focus_pane_right = "ctrl+l"
+
+# Pane splits
+split_vertical = "prefix+d"
+split_horizontal = "prefix+shift+d"
+
+# Tab navigation
+previous_tab = "prefix+p"
+next_tab = "prefix+n"
+new_tab = "prefix+w"
+rename_tab = "prefix+o"
+close_tab = "prefix+shift+x"
+
+# Workspaces
+new_workspace = "prefix+shift+w"
+rename_workspace = "prefix+shift+o"
+previous_workspace = "prefix+["
+next_workspace = "prefix+]"
+navigate_workspace_up = "k"
+navigate_workspace_down = "j"
+goto = "prefix+g"
+previous_agent = "prefix+alt+k"
+next_agent = "prefix+alt+j"
+open_worktree = ""
+resize_mode = "prefix+shift+R"
+
+# Copy mode / Edit Scrollback
+copy_mode = "prefix+c"
+open_notification_target = "prefix+shift+n"
+
+[[keys.command]]
+key = "prefix+shift+b"
+type = "shell"
+command = "herdr tab create --cwd ~/Documents/Notes --label \"Second Brain\" --focus"
+description = "Open Second Brain"
+
+# [[keys.command]]
+# key = "prefix+shift+g"
+# type = "pane"
+# command = "gemini"
+# description = "Split and run Gemini"
+
+[[keys.command]]
+key = "prefix+shift+g"
+type = "shell"
+command = "python3 ~/.config/herdr/launch_agent.py \"$HERDR_ACTIVE_PANE_CWD\""
+description = "Launch opencode in agent workspace"
+
+[[keys.command]]
+key = "prefix+shift+s"
+type = "pane"
+command = "zsh -c 'read \"?Enter workspace name: \" name; [[ -n \"$name\" ]] && herdr workspace create --label \"$name\" --focus'"
+description = "Create named workspace"
+
+[[keys.command]]
+key = "prefix+shift+h"
+type = "shell"
+command = "herdr pane resize --direction left --amount 2 --current"
+description = "resize pane left"
+
+[[keys.command]]
+key = "prefix+shift+j"
+type = "shell"
+command = "herdr pane resize --direction down --amount 1 --current"
+description = "resize pane down"
+
+[[keys.command]]
+key = "prefix+shift+k"
+type = "shell"
+command = "herdr pane resize --direction up --amount 1 --current"
+description = "resize pane up"
+
+[[keys.command]]
+key = "prefix+shift+l"
+type = "shell"
+command = "herdr pane resize --direction right --amount 2 --current"
+description = "resize pane right"
+
+[theme]
+name = "catppuccin"
+auto_switch = false
+
+[ui.toast]
+delivery = "herdr"
+
+# Styles
+[ui]
+pane_borders = false
+pane_gaps = true
+
+
+# Plugin
+[[keys.command]]
+key = "ctrl+h"
+type = "plugin_action"
+command = "vim-herdr-navigation.left"
+description = "navigate left (vim/herdr)"
+
+[[keys.command]]
+key = "ctrl+j"
+type = "plugin_action"
+command = "vim-herdr-navigation.down"
+description = "navigate down (vim/herdr)"
+
+[[keys.command]]
+key = "ctrl+k"
+type = "plugin_action"
+command = "vim-herdr-navigation.up"
+description = "navigate up (vim/herdr)"
+
+[[keys.command]]
+key = "ctrl+l"
+type = "plugin_action"
+command = "vim-herdr-navigation.right"
+description = "navigate right (vim/herdr)"
+
+[[keys.command]]
+key = "prefix+shift+t"
+type = "plugin_action"
+command = "dave.token-dashboard.open-dashboard"
+description = "open agent token dashboard"

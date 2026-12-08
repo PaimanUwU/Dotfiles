@@ -1,0 +1,30 @@
+fullscreen = true
+
+# term = xterm-kitty
+
+font-family = "JetBrainsMono Nerd Font"
+font-size = 13
+#background = 0F0F1A
+background = 1E1D2D 
+theme = Catppuccin Macchiato
+cursor-style = bar
+
+window-padding-x = 5
+window-padding-y = 5
+window-padding-balance = true
+
+keybind = cmd+t=unbind
+# keybind = cmd+t=text:\x14
+
+keybind = super+alt+h=goto_split:left
+keybind = super+alt+l=goto_split:right
+keybind = super+alt+j=goto_split:down
+keybind = super+alt+k=goto_split:up
+
+keybind = super+ctrl+h=resize_split:left,10
+keybind = super+ctrl+l=resize_split:right,10
+keybind = super+ctrl+j=resize_split:down,10
+keybind = super+ctrl+k=resize_split:up,10
+
+# This creates a session based on the current time/PID so they are always unique
+command = zsh -c "herdr --session PaimanUwU"

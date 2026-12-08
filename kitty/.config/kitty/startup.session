@@ -1,0 +1,3 @@
+# Kitty startup session
+# Mirrors Ghostty's: command = zsh -c "herdr --session PaimanUwU"
+launch zsh -c "herdr --session PaimanUwU"

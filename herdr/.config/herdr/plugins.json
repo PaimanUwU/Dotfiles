@@ -1,0 +1,139 @@
+[
+  {
+    "plugin_id": "dave.token-dashboard",
+    "name": "Token Dashboard",
+    "version": "0.1.0",
+    "min_herdr_version": "0.7.0",
+    "description": "Live token spend dashboard + cost notifications for Herdr agent panes",
+    "manifest_path": "/Users/adiaimanputra/Documents/Dotfiles/herdr/.config/herdr/plugins/github/dave.token-dashboard-c1bf535be307/herdr-plugin.toml",
+    "plugin_root": "/Users/adiaimanputra/Documents/Dotfiles/herdr/.config/herdr/plugins/github/dave.token-dashboard-c1bf535be307",
+    "enabled": true,
+    "platforms": [
+      "macos",
+      "linux"
+    ],
+    "build": [
+      {
+        "platforms": [
+          "macos",
+          "linux"
+        ],
+        "command": [
+          "./scripts/build.sh"
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "id": "open-dashboard",
+        "title": "Open Token Dashboard",
+        "contexts": [
+          "workspace"
+        ],
+        "command": [
+          "./bin/token-dashboard",
+          "--open"
+        ]
+      }
+    ],
+    "events": [
+      {
+        "on": "pane.agent_status_changed",
+        "command": [
+          "./bin/token-dashboard",
+          "--notify"
+        ]
+      }
+    ],
+    "panes": [
+      {
+        "id": "dashboard",
+        "title": "Token Dashboard",
+        "placement": "tab",
+        "command": [
+          "./bin/token-dashboard"
+        ]
+      }
+    ],
+    "source": {
+      "kind": "github",
+      "owner": "Davidcreador",
+      "repo": "herdr-token-dashboard",
+      "resolved_commit": "845061589bfef53df4312f67a1e7336e5e47cd8c",
+      "managed_path": "/Users/adiaimanputra/.config/herdr/plugins/github/dave.token-dashboard-c1bf535be307",
+      "installed_unix_ms": 1787849788995
+    }
+  },
+  {
+    "plugin_id": "vim-herdr-navigation",
+    "name": "Vim Herdr Navigation",
+    "version": "0.1.0",
+    "min_herdr_version": "0.7.0",
+    "description": "Seamless Ctrl+h/j/k/l navigation across herdr panes and Vim/Neovim splits",
+    "manifest_path": "/Users/adiaimanputra/Documents/Dotfiles/herdr/.config/herdr/plugins/github/vim-herdr-navigation-a8bf42123d81/herdr-plugin.toml",
+    "plugin_root": "/Users/adiaimanputra/Documents/Dotfiles/herdr/.config/herdr/plugins/github/vim-herdr-navigation-a8bf42123d81",
+    "enabled": true,
+    "platforms": [
+      "linux",
+      "macos"
+    ],
+    "actions": [
+      {
+        "id": "down",
+        "title": "Navigate down (Vim/herdr)",
+        "contexts": [
+          "global"
+        ],
+        "command": [
+          "bash",
+          "navigate.sh",
+          "down"
+        ]
+      },
+      {
+        "id": "left",
+        "title": "Navigate left (Vim/herdr)",
+        "contexts": [
+          "global"
+        ],
+        "command": [
+          "bash",
+          "navigate.sh",
+          "left"
+        ]
+      },
+      {
+        "id": "right",
+        "title": "Navigate right (Vim/herdr)",
+        "contexts": [
+          "global"
+        ],
+        "command": [
+          "bash",
+          "navigate.sh",
+          "right"
+        ]
+      },
+      {
+        "id": "up",
+        "title": "Navigate up (Vim/herdr)",
+        "contexts": [
+          "global"
+        ],
+        "command": [
+          "bash",
+          "navigate.sh",
+          "up"
+        ]
+      }
+    ],
+    "source": {
+      "kind": "github",
+      "owner": "paulbkim-dev",
+      "repo": "vim-herdr-navigation",
+      "resolved_commit": "79679dacc791f70fc34de8b29a3cf9706c0f5b2f",
+      "managed_path": "/Users/adiaimanputra/.config/herdr/plugins/github/vim-herdr-navigation-a8bf42123d81",
+      "installed_unix_ms": 1787849786005
+    }
+  }
+]

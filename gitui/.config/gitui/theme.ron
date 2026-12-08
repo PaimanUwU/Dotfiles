@@ -1,0 +1,23 @@
+(
+    selected_tab: Some("Reset"),
+    command_fg: Some("#cdd6f4"),          // Text
+    selection_bg: Some("#585b70"),        // Surface2
+    selection_fg: Some("#cdd6f4"),        // Text
+    cmdbar_bg: Some("#11111b"),           // Crust
+    cmdbar_extra_lines_bg: Some("#11111b"), // Crust
+    disabled_fg: Some("#6c7086"),         // Overlay0
+    diff_line_add: Some("#a6e3a1"),       // Green
+    diff_line_delete: Some("#f38ba8"),    // Red
+    diff_file_added: Some("#a6e3a1"),     // Green
+    diff_file_removed: Some("#f38ba8"),   // Red
+    diff_file_moved: Some("#cba6f7"),     // Mauve
+    diff_file_modified: Some("#f9e2af"),  // Yellow
+    commit_hash: Some("#b4befe"),         // Lavender
+    commit_time: Some("#bac2de"),         // Subtext0
+    commit_author: Some("#74c7ec"),       // Sapphire
+    danger_fg: Some("#f38ba8"),           // Red
+    push_gauge_bg: Some("#89b4fa"),       // Blue
+    push_gauge_fg: Some("#1e1e2e"),       // Base
+    tag_fg: Some("#f2cdcd"),              // Flamingo
+    branch_fg: Some("#94e2d5"),           // Teal
+)
